@@ -1,0 +1,46 @@
+{
+  "podcasts": [
+    {
+      "id": "a3c1d4b5-6789-4abc-def0-1234567890ab",
+      "title": "Tech Talks Daily",
+      "description": "Daily conversations with tech leaders.",
+      "coverUrl": "https://example.com/covers/tech-talks.png",
+      "createdAt": "2025-01-01T10:00:00.000Z",
+      "updatedAt": "2025-01-05T12:30:00.000Z"
+    },
+    {
+      "title": "Café com Código",
+      "description": "Discussões curtas sobre desenvolvimento, ferramentas e boas práticas.",
+      "coverUrl": "https://example.com/images/cafe-com-codigo-cover.jpg",
+      "createdAt": "2025-10-29T19:31:20.786Z",
+      "updatedAt": "2025-10-29T19:31:20.786Z",
+      "id": "3aa015eb-8409-45ae-a74f-37c43c60fe1c"
+    }
+  ],
+  "episodes": [
+    {
+      "id": "f1e2d3c4-b5a6-7890-1234-abcdef678901",
+      "podcastId": "a3c1d4b5-6789-4abc-def0-1234567890ab",
+      "title": "SaaS Metrics 101",
+      "description": "Understanding SaaS financial metrics.",
+      "audioUrl": "https://example.com/audio/saas-metrics.mp3",
+      "coverUrl": "https://example.com/covers/episode01.png",
+      "durationSeconds": 1860,
+      "publishedAt": "2025-01-03T08:00:00.000Z",
+      "createdAt": "2025-01-02T09:00:00.000Z",
+      "updatedAt": "2025-01-03T08:00:00.000Z"
+    },
+    {
+      "podcastId": "3aa015eb-8409-45ae-a74f-37c43c60fe1c",
+      "title": "Persistência em Node.js: escolhas e trade-offs",
+      "description": "Comparação prática entre bancos relacionais, NoSQL e opções de persistência em memória para aplicações Node.js. Exemplos, benchmarks e recomendações.",
+      "audioUrl": "https://cdn.example.com/audio/ep-persistencia-nodejs.mp3",
+      "coverUrl": "https://cdn.example.com/images/ep-persistencia-cover.jpg",
+      "durationSeconds": 2560,
+      "publishedAt": "2025-11-01T09:00:00.000Z",
+      "createdAt": "2025-10-29T19:40:51.515Z",
+      "updatedAt": "2025-10-29T19:40:51.515Z",
+      "id": "84a166bf-3b91-4abc-85a4-8545a1634878"
+    }
+  ]
+}
