@@ -2,7 +2,7 @@
   "name": "my-podcast-api",
   "version": "0.0.1",
   "description": "",
-  "author": "",
+  "author": "Luis Felipe Carvalho Silva <luis10.felipe1@gmail.com>",
   "private": true,
   "license": "UNLICENSED",
   "scripts": {
