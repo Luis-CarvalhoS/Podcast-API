@@ -18,7 +18,7 @@ npm install
 npm run start:dev
 ```
 
-Application boots on `http://localhost:3000`. The API is namespaced with `/api/v1`.
+Application boots on `http://localhost:3000`. The API is namespaced with `/api/v1`. 
 
 ### Key Endpoints
 
